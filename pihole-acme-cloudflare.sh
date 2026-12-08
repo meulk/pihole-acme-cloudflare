@@ -30,7 +30,7 @@ CF_Account_ID="${CF_Account_ID:-}"     # only for account-owned tokens
 CF_Zone_ID="${CF_Zone_ID:-}"           # optional: lets the token skip Zone:Read
 CHALLENGE_ALIAS="${CHALLENGE_ALIAS:-}" # optional: Cloudflare domain that answers the challenge (DNS alias mode)
 CA="${CA:-letsencrypt}"                # letsencrypt | zerossl | google | any acme.sh --server value
-KEY_TYPE="${KEY_TYPE:-ec-256}"         # ec-256 | ec-384 | 2048 | 3072 | 4096
+KEY_TYPE="${KEY_TYPE:-ec-384}"         # ec-384 | 2048 | 3072 | 4096
 DOCKER_CONTAINER="${DOCKER_CONTAINER:-}" # Pi-hole container name (auto-detected if pihole-FTL isn't on the host)
 PIHOLE_DIR="${PIHOLE_DIR:-}"           # host path of /etc/pihole (auto-detected)
 ACME_HOME="${ACME_HOME:-/root/.acme.sh}"
@@ -93,7 +93,7 @@ On the first run they can also come from environment variables (unattended setup
                     (needs a CNAME _acme-challenge.<name> -> _acme-challenge.<alias domain>)
   EMAIL             ACME account email (optional for Let's Encrypt, required for ZeroSSL)
   CA                letsencrypt (default), zerossl, google, ...
-  KEY_TYPE          ec-256 (default), ec-384, 2048, 4096
+  KEY_TYPE          ec-384 (default), ec-384, 2048, 4096
   DOCKER_CONTAINER  Pi-hole container name (auto-detected)
   PIHOLE_DIR        host path of the container's /etc/pihole (auto-detected)
 
